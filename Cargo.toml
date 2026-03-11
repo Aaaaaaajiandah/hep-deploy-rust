@@ -1,0 +1,13 @@
+[package]
+name = "hep-deploy"
+version = "1.0.0"
+edition = "2021"
+description = "hep-deploy — deployment manager for the hep ecosystem (Rust edition)"
+
+[[bin]]
+name = "hep-deploy"
+path = "src/main.rs"
+
+[dependencies]
+flate2  = "1.0"
+chrono  = "0.4"
